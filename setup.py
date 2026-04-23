@@ -108,7 +108,7 @@ def main():
             'click>=5.1,<7.0',
             'pygments>=2.0.2,<3.0.0',
             'feedparser>=6.0.0',
-            'pytz>=2016.3,<2017.0',
+            'pytz>=2020.0',
             'docopt>=0.6.2,<1.0.0',
             'uritemplate.py>=1.0.0,<4.0.0',
         ],
